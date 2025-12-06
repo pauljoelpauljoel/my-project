@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ctrl + Alt _ fun ;</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="glass-panel fade-in">
+            <h1>Quiz Challenge</h1>
+            <p>Enter your details to start the exam.</p>
+            <div class="input-group">
+                <input type="text" id="student-name" placeholder="Full Name" required>
+                <input type="text" id="student-reg" placeholder="Register Number" required>
+            </div>
+            <button id="start-btn" class="btn">Start Game</button>
+        </div>
+
+        <!-- Quiz Screen (Exam Mode) -->
+        <div id="quiz-screen" class="glass-panel hide quiz-container-expanded">
+            <div class="game-container">
+                <!-- Left: Question Area -->
+                <div class="question-section">
+                    <div class="info-bar">
+                        <span id="question-count">Question 1/30</span>
+                        <!-- Score removed from UI -->
+                    </div>
+                    <div id="question-text" class="question-text">
+                        <!-- Question here -->
+                    </div>
+                    <div id="options-grid" class="options-grid">
+                        <!-- Options here -->
+                    </div>
+                    <div class="nav-buttons">
+                        <button id="prev-btn" class="btn">Previous</button>
+                        <button id="next-btn" class="btn">Next Question</button>
+                    </div>
+                </div>
+
+                <!-- Right: Question Palette -->
+                <div class="palette-section">
+                    <h3>Question Palette</h3>
+                    <div id="palette-grid" class="palette-grid">
+                        <!-- 30 Palette Boxes will be generated here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="glass-panel hide">
+            <h1>Quiz Completed!</h1>
+            <div class="score-display">
+                <span id="final-score">0</span>/<span id="total-questions">30</span>
+            </div>
+            <p class="message" id="result-message">Great effort!</p>
+            <button id="restart-btn" class="btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
